@@ -60,6 +60,8 @@ A separate-computer clean-install and full user-acceptance cycle remain necessar
 ## Documentation
 
 - [Product overview for educational organizations](docs/SALES-OVERVIEW.md)
+- [Partner program (English)](docs/PARTNER-PROGRAM.md)
+- [برنامه همکاری (فارسی)](docs/PARTNER-PROGRAM-fa.md)
 - [Launch announcement and outreach materials](docs/LAUNCH-ANNOUNCEMENT.md)
 - [Software directory submission profile](docs/DIRECTORY-LISTING.md)
 - [Features and workflows](docs/FEATURES.md)
