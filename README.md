@@ -14,7 +14,6 @@ The latest published release provides separate Persian and English Debian packag
 | --- | --- |
 | English | [eduasset-en_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-en_1.3.29-1_all.deb) |
 | فارسی | [eduasset-fa_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-fa_1.3.29-1_all.deb) |
-| Python source | [EduAsset-1.3.29-python-source.tar.gz](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/EduAsset-1.3.29-python-source.tar.gz) |
 | Checksums | [SHA256SUMS](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/SHA256SUMS) |
 
 See the [full release page](https://github.com/alellatehran/eduasset/releases/tag/v1.3.29) for release details and all downloads.
@@ -72,10 +71,10 @@ EduAsset follows a **proprietary licensing model** with two intended paths:
 - **Evaluation:** limited internal testing under a written evaluation grant. The grant defines the evaluation period, scope and limits; do not assume every published build enforces a countdown automatically.
 - **Commercial:** ongoing production use requires a separate written commercial license defining the organization, license metric, term, fees, upgrades and support.
 
-All rights are reserved except those expressly granted in writing. The current v1.3.29 release previously included a source archive. Public source cleanup is in progress; previously published Git objects or cached copies may remain accessible until repository history and release assets are fully cleaned.
+All rights are reserved except those expressly granted in writing. The source archive has been removed from the public v1.3.29 release downloads. This does not guarantee that previously published Git objects, forks, or cached copies have been erased. The repository history has not been rewritten.
 
 ## Feedback and collaboration
 
-For evaluation feedback, bug reports or feature requests, please [open an issue](https://github.com/alellatehran/eduasset/issues).
+For evaluation enquiries, bug reports or feature requests, please [open an issue](https://github.com/alellatehran/eduasset/issues). Do not include passwords, private records or sensitive institutional data in public issues.
 
-If EduAsset may be useful to your educational organization, you can share the [project page](https://github.com/alellatehran/eduasset) or the [latest release](https://github.com/alellatehran/eduasset/releases/latest).
+If EduAsset may be useful to your educational organization, start with a non-production evaluation and review the documented limitations before making a purchasing decision. You can share the [project page](https://github.com/alellatehran/eduasset) or the [latest release](https://github.com/alellatehran/eduasset/releases/latest).
