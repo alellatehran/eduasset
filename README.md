@@ -1,8 +1,24 @@
 # EduAsset — Educational Asset & Equipment Management
 
-**A bilingual Linux desktop application for managing equipment and institutional assets in schools, vocational and technical colleges, universities, and other educational organizations.**
+**EduAsset is a bilingual Linux desktop application for organizing equipment and institutional assets in schools, vocational and technical colleges, universities, and other educational organizations.**
 
-EduAsset brings asset records, inventory activities, maintenance, procurement and equipment transfers into one desktop workspace.
+It brings equipment records, inventory activities, maintenance, procurement and equipment transfers into one desktop workspace.
+
+[![Latest release](https://img.shields.io/github/v/release/alellatehran/eduasset?display_name=tag)](https://github.com/alellatehran/eduasset/releases/latest)
+[![License](https://img.shields.io/badge/license-see%20repository-blue)](LICENSE)
+
+## Download EduAsset 1.3.29
+
+The latest published release includes separate Persian and English Debian packages, plus the Python source archive.
+
+| Edition | Download |
+| --- | --- |
+| English | [eduasset-en_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-en_1.3.29-1_all.deb) |
+| فارسی | [eduasset-fa_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-fa_1.3.29-1_all.deb) |
+| Python source | [EduAsset-1.3.29-python-source.tar.gz](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/EduAsset-1.3.29-python-source.tar.gz) |
+| Checksums | [SHA256SUMS](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/SHA256SUMS) |
+
+See the [full release page](https://github.com/alellatehran/eduasset/releases/tag/v1.3.29) for release details and all downloads.
 
 ## Key capabilities
 
@@ -13,21 +29,23 @@ EduAsset brings asset records, inventory activities, maintenance, procurement an
 - **Transfers and custody:** requests and approval workflows for moving or assigning equipment.
 - **Reporting and audit:** operational reports, CSV exports and activity records.
 - **Persian and English:** separate localized editions.
-- **Linux desktop:** Debian package (`.deb`) for compatible Debian/Ubuntu-based distributions.
-
-## Download
-
-Installable packages will be published on the [GitHub Releases page](../../releases). The current build prepared for publication is **1.3.28-1**.
+- **Linux desktop:** Debian packages for compatible Debian-based distributions.
 
 ## Installation
 
-After downloading the English package, install it on Debian, Ubuntu or Linux Mint:
+On Debian, Ubuntu or Linux Mint, download the package for your language, open a terminal in the download directory, and run the matching command:
 
+**English**
 ```bash
-sudo apt install ./eduasset-en_1.3.28-1_all.deb
+sudo apt install ./eduasset-en_1.3.29-1_all.deb
 ```
 
-Launch **EduAsset English** from your applications menu.
+**Persian**
+```bash
+sudo apt install ./eduasset-fa_1.3.29-1_all.deb
+```
+
+Launch the corresponding EduAsset edition from your applications menu. See the [installation guide](docs/INSTALL.md) for additional notes.
 
 ## Technology
 
@@ -39,7 +57,7 @@ Launch **EduAsset English** from your applications menu.
 
 The current desktop edition uses a local SQLite database. PostgreSQL schema and migration preparation exist, but PostgreSQL is **not yet connected to the running desktop application**. LDAP/Active Directory adapters and enterprise API security components have been prepared, but a live organization-specific directory, production TLS configuration and external service integrations have not been commissioned.
 
-A separate-computer clean-install and full user-acceptance cycle remain necessary before describing this build as production-certified. See [Deployment status](docs/DEPLOYMENT-STATUS.md).
+A separate-computer clean-install and full user-acceptance cycle remain necessary before describing this build as production-certified. EduAsset should be evaluated in a test environment before operational rollout. See [Deployment status](docs/DEPLOYMENT-STATUS.md).
 
 ## Documentation
 
@@ -48,8 +66,8 @@ A separate-computer clean-install and full user-acceptance cycle remain necessar
 - [Deployment status and known limitations](docs/DEPLOYMENT-STATUS.md)
 - [Release notes](docs/RELEASE-NOTES.md)
 
-## Project
+## Feedback and collaboration
 
-EduAsset is intended for educational organizations that need a practical way to keep equipment information, inventory, maintenance and procurement workflows organized on Linux.
+For evaluation feedback, bug reports or feature requests, please [open an issue](https://github.com/alellatehran/eduasset/issues).
 
-For questions, evaluation feedback or collaboration, open a [GitHub Discussion or Issue](../../issues).
+If EduAsset may be useful to your educational organization, you can share the [project page](https://github.com/alellatehran/eduasset) or the [latest release](https://github.com/alellatehran/eduasset/releases/latest).
