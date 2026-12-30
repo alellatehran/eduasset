@@ -59,6 +59,7 @@ A separate-computer clean-install and full user-acceptance cycle remain necessar
 
 ## Documentation
 
+- [Product overview for educational organizations](docs/SALES-OVERVIEW.md)
 - [Features and workflows](docs/FEATURES.md)
 - [Installation guide](docs/INSTALL.md)
 - [Deployment status and known limitations](docs/DEPLOYMENT-STATUS.md)
