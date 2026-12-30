@@ -8,7 +8,7 @@ It brings equipment records, inventory activities, maintenance, procurement and 
 
 ## Download EduAsset 1.3.29
 
-The latest published release includes separate Persian and English Debian packages, plus the Python source archive.
+The latest published release includes separate Persian and English Debian packages, plus a Python source archive. EduAsset is proprietary software; downloading a public file does not grant permission to use, modify or redistribute the software. See [LICENSE](LICENSE), [EULA](EULA.md) and the [licensing overview](docs/LICENSING.md).
 
 | Edition | Download |
 | --- | --- |
@@ -64,6 +64,15 @@ A separate-computer clean-install and full user-acceptance cycle remain necessar
 - [Installation guide](docs/INSTALL.md)
 - [Deployment status and known limitations](docs/DEPLOYMENT-STATUS.md)
 - [Release notes](docs/RELEASE-NOTES.md)
+
+## Licensing
+
+EduAsset follows a **proprietary licensing model** with two intended paths:
+
+- **Evaluation:** limited internal testing under a written evaluation grant. The grant defines the evaluation period, scope and limits; do not assume every published build enforces a countdown automatically.
+- **Commercial:** ongoing production use requires a separate written commercial license defining the organization, license metric, term, fees, upgrades and support.
+
+All rights are reserved except those expressly granted in writing. The current public repository and v1.3.29 release still contain a downloadable Python source archive; the licensing notice does not technically prevent access to files already published. Removal of public source and any Git-history rewrite are separate decisions and have not been performed.
 
 ## Feedback and collaboration
 
