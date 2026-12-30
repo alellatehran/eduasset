@@ -16,6 +16,6 @@ All rights are reserved except those expressly granted in writing. Users may not
 
 ## Current release notice
 
-The public GitHub repository and the v1.3.29 release currently expose a Python source archive. The proprietary notice states the intended licensing terms, but it does not technically prevent visitors from downloading already-public source material. The rights holder must decide separately whether to remove public source distribution and, if desired, rewrite Git history. Such changes are not performed by this document update.
+The Python source archive has been removed from the public v1.3.29 release downloads. This does not establish that previously published Git objects, forks, clones or cached copies have been erased. The repository history has not been rewritten. The proprietary notice defines the intended licensing terms but does not technically prevent access to material already copied by third parties.
 
 See [LICENSE](../LICENSE) and [EULA](../EULA.md). This is a licensing framework; obtain legal review and issue a completed written agreement before accepting commercial customers.
