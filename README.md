@@ -61,6 +61,7 @@ A separate-computer clean-install and full user-acceptance cycle remain necessar
 
 - [Product overview for educational organizations](docs/SALES-OVERVIEW.md)
 - [Launch announcement and outreach materials](docs/LAUNCH-ANNOUNCEMENT.md)
+- [Software directory submission profile](docs/DIRECTORY-LISTING.md)
 - [Features and workflows](docs/FEATURES.md)
 - [Installation guide](docs/INSTALL.md)
 - [Deployment status and known limitations](docs/DEPLOYMENT-STATUS.md)
