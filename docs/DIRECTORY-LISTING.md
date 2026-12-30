@@ -66,3 +66,26 @@ EduAsset is proprietary software. Limited internal evaluation may be authorized 
 - Do not invent a price, trial duration, support SLA, customer list, certifications, company registration, or physical business address.
 - Evaluation access is by written authorization; do not promise an automatically enforced time-limited trial unless the build actually enforces it.
 - Link to the official GitHub release for downloads. Do not upload installers to third-party mirrors without explicit authorization.
+
+
+## Recommended directory targets
+
+### BuildForPeople — primary target
+
+- Submission: https://buildforpeople.dev/submit
+- Paid and closed-source tools are explicitly accepted; the directory labels the licence and payment model.
+- Listing is free and manually reviewed.
+- Sign-in is required with GitHub or an email code.
+- For EduAsset, describe it as **proprietary / paid**, a **Linux desktop app**, with local SQLite storage. Explain that the current release is a single-site desktop evaluation build and clearly list the enterprise limitations already stated above.
+- The repository owner's GitHub avatar can be used if no icon is supplied. The listing form asks for a short tagline, Markdown description, licence, payment model, stage and tags.
+
+### Global Software Index — do not submit unless written permission is obtained
+
+The submission form appears to allow free anonymous software profiles, but its current Terms of Use prohibit commercial/business use and commercial advertising without a separate agreement, and specify a €5,000 contractual penalty per violation. It also grants broad, perpetual rights to submitted contributions. Do not accept those terms or submit EduAsset as a commercial listing without first obtaining written permission and reviewing the agreement.
+
+### DR4 Checker — secondary target
+
+- Submission: https://dr4check.com/submit
+- Desktop Linux apps are accepted and listing is free.
+- A square logo and real product screenshots are required. Submit only after current screenshots are prepared and checked.
+
