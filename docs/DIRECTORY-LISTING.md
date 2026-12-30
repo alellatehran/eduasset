@@ -89,3 +89,13 @@ The submission form appears to allow free anonymous software profiles, but its c
 - Desktop Linux apps are accepted and listing is free.
 - A square logo and real product screenshots are required. Submit only after current screenshots are prepared and checked.
 
+
+
+### Appzlr — possible free listing, taxonomy fit to be checked
+
+- Submission: https://appzlr.com/submit
+- Linux desktop and paid software are supported; ordinary listing is free and reviewed by a person.
+- The app icon is required; screenshots are optional. The official English SVG icon is now published at https://raw.githubusercontent.com/alellatehran/eduasset/main/assets/eduasset-icon.svg
+- The form asks for at least three alternatives (three to five recommended). Potential comparisons include Snipe-IT, GLPI and AssetTiger, but the directory's current category list has no dedicated asset-management category. Do not submit under an inaccurate category just to get listed.
+- Submission requires signing in with GitHub or Google. A $10 boost is optional and should not be purchased.
+
