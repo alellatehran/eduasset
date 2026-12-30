@@ -3,9 +3,7 @@
 Release date: 2026-12-31
 
 ## Downloads
-- English: [eduasset-en_1.3.29-1_all.deb](./eduasset-en_1.3.29-1_all.deb)
-- Persian: [eduasset-fa_1.3.29-1_all.deb](./eduasset-fa_1.3.29-1_all.deb)
-- Checksums: [SHA256SUMS](./SHA256SUMS)
+- Package binaries were built and tested locally. Upload of the `.deb` files and checksum manifest to this repository is pending reconnection to the build computer.
 
 ## Updates
 - Improved English asset status and physical-condition filters.
@@ -22,8 +20,6 @@ Release date: 2026-12-31
 - Package contents exclude local databases and backup files. Each user gets a separate local data directory.
 
 ## Installation
-English: `sudo apt install ./eduasset-en_1.3.29-1_all.deb`
-
-Persian: `sudo apt install ./eduasset-fa_1.3.29-1_all.deb`
+After the `.deb` assets are attached to this release, download the required package and install it with `sudo apt install ./PACKAGE_NAME.deb`.
 
 The desktop application uses SQLite by default. PostgreSQL, LDAP/Active Directory and external integrations require separate deployment configuration and acceptance testing. Validate backup/restore, roles and workflows before production use.
