@@ -5,7 +5,6 @@
 It brings equipment records, inventory activities, maintenance, procurement and equipment transfers into one desktop workspace.
 
 [![Latest release](https://img.shields.io/github/v/release/alellatehran/eduasset?display_name=tag)](https://github.com/alellatehran/eduasset/releases/latest)
-[![License](https://img.shields.io/badge/license-see%20repository-blue)](LICENSE)
 
 ## Download EduAsset 1.3.29
 
