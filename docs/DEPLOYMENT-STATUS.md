@@ -39,6 +39,12 @@ Security controls have been added to the API components, but production deployme
 
 A clean installation on an independent computer and full user-acceptance testing remain outstanding. This repository therefore describes the software as an evaluation/release candidate, not as independently certified or production-approved software.
 
+## Latest English-edition maintenance update — 2026-12-31
+
+The English UI received a focused consistency pass for asset-status and physical-condition filters, maintenance status handling, and operational status labels used by transfer/custody, reservation and inspection workflows. Jalali-formatted sample dates in the English edition's UI-state snapshot were normalized to ISO Gregorian dates. The SQLite integrity check passed and no Persian-script text was found in the inspected English database text fields. The installed UI was smoke-tested for the `Under Repair` asset filter, which returned the two matching records in the current sample dataset. JavaScript syntax checks passed for all six script blocks.
+
+**Packaging note:** these are updates to the working application files. A fresh Debian package containing this exact update has not yet been built or independently clean-installed; the published package version above should not be assumed to contain these changes until a new package is produced and tested.
+
 ## Recommended evaluation
 
 Use a test installation with representative equipment records and roles. Validate asset creation, inventory reconciliation, maintenance, procurement approvals, transfer approvals, exports, backup and restore before relying on the application for operational records.
