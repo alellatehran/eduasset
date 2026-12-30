@@ -1,13 +1,15 @@
-# Release Notes — 1.3.28-1
+# Release Notes — 1.3.29-1
 
-## Package
+## Published packages
 
-- English: `eduasset-en_1.3.28-1_all.deb`
-- Persian: `eduasset-fa_1.3.28-1_all.deb`
+- English: [eduasset-en_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-en_1.3.29-1_all.deb)
+- Persian: [eduasset-fa_1.3.29-1_all.deb](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/eduasset-fa_1.3.29-1_all.deb)
+- Python source: [EduAsset-1.3.29-python-source.tar.gz](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/EduAsset-1.3.29-python-source.tar.gz)
+- Checksums: [SHA256SUMS](https://github.com/alellatehran/eduasset/releases/download/v1.3.29/SHA256SUMS)
 
 ## Application scope
 
-This release line focuses on educational asset and equipment management, including:
+This release provides Persian and English Linux desktop editions for educational asset and equipment management. The application scope includes:
 
 - Asset register and equipment lifecycle information.
 - Inventory and reconciliation workflows.
@@ -16,25 +18,22 @@ This release line focuses on educational asset and equipment management, includi
 - Equipment transfer and custody workflows.
 - Reporting, exports and local data backup.
 
-## Verification notes
+## Platform and data
 
-Earlier English-edition release checks documented Python unit tests, JavaScript syntax checks, SQLite integrity checks and isolated procurement workflow tests. These results are not a substitute for a fresh clean-install and user-acceptance test of the exact 1.3.28-1 package.
+- Linux desktop
+- Debian package format (`.deb`)
+- Python 3 and GTK
+- Local SQLite database
+
+## Verification and deployment notes
+
+The release assets and their published SHA-256 digests are available on the GitHub release page. A successful download checksum confirms file integrity; it does not replace independent installation and acceptance testing.
+
+A clean installation on a separate computer and full organizational user-acceptance testing remain recommended before operational rollout.
 
 ## Known limitations
 
 - The desktop application currently uses SQLite; PostgreSQL is not an active backend.
 - LDAP/Active Directory and enterprise multi-site deployment require organization-specific configuration and validation.
 - Production TLS and external service integrations require deployment work.
-- Independent clean-install and full user-acceptance testing remain pending.
-
-
-## Working-tree follow-up — 2026-12-31
-
-The English edition received additional consistency fixes after the 1.3.28-1 package notes were prepared:
-
-- Aligned asset operational-status and physical-condition filters with the English values used by the application.
-- Corrected English status handling for preventive maintenance and several equipment-operation workflows.
-- Normalized remaining Jalali-formatted sample dates in the English UI-state snapshot to ISO Gregorian dates.
-- Rechecked JavaScript syntax, SQLite integrity and the installed `Under Repair` asset filter.
-
-These changes are recorded as working-tree follow-up, not as a claim that a new `.deb` package has already been built. A new package and clean-install verification are still required before issuing a new binary release.
+- The software has not been independently certified as production-ready.
