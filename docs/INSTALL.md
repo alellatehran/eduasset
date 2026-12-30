@@ -4,27 +4,43 @@
 
 EduAsset is distributed as a Debian package (`.deb`) for compatible Debian-based Linux distributions, including Ubuntu and Linux Mint.
 
+Download the latest packages from the [EduAsset v1.3.29 release page](https://github.com/alellatehran/eduasset/releases/tag/v1.3.29).
+
 ## English edition
 
-1. Download `eduasset-en_1.3.28-1_all.deb` from the project's Releases page.
+1. Download `eduasset-en_1.3.29-1_all.deb` from the Releases page.
 2. Open a terminal in the download directory.
 3. Install the package:
 
    ```bash
-   sudo apt install ./eduasset-en_1.3.28-1_all.deb
+   sudo apt install ./eduasset-en_1.3.29-1_all.deb
    ```
 
 4. Start **EduAsset English** from the applications menu.
 
-APT resolves package dependencies. An administrator password may be requested by the operating system.
-
 ## Persian edition
 
-The Persian package is named `eduasset-fa_1.3.28-1_all.deb`. Install it with:
+1. Download `eduasset-fa_1.3.29-1_all.deb`.
+2. Open a terminal in the download directory.
+3. Install the package:
+
+   ```bash
+   sudo apt install ./eduasset-fa_1.3.29-1_all.deb
+   ```
+
+4. Start the Persian edition from the applications menu.
+
+APT resolves package dependencies. An administrator password may be requested by the operating system.
+
+## Verify downloads
+
+The release includes a `SHA256SUMS` file containing SHA-256 checksums for both Debian packages and the Python source archive. After downloading all three files into the same directory structure shown in the checksum file, verify them with:
 
 ```bash
-sudo apt install ./eduasset-fa_1.3.28-1_all.deb
+sha256sum --check SHA256SUMS
 ```
+
+For the source archive, preserve its relative `source/` directory when checking the published checksum, or adjust the checksum file path to match your download layout.
 
 ## Data and backups
 
