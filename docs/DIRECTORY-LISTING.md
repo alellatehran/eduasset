@@ -76,6 +76,7 @@ EduAsset is proprietary software. Limited internal evaluation may be authorized 
 - Paid and closed-source tools are explicitly accepted; the directory labels the licence and payment model.
 - Listing is free and manually reviewed.
 - Sign-in is required with GitHub or an email code.
+- **Important eligibility condition:** for a paid closed-source app, the directory asks the maker to provide a free 7-day trial of the full version; it contacts the maker by email to arrange this. Do not submit until the maker explicitly approves providing this evaluation access and a workable delivery method is agreed.
 - For EduAsset, describe it as **proprietary / paid**, a **Linux desktop app**, with local SQLite storage. Explain that the current release is a single-site desktop evaluation build and clearly list the enterprise limitations already stated above.
 - The repository owner's GitHub avatar can be used if no icon is supplied. The listing form asks for a short tagline, Markdown description, licence, payment model, stage and tags.
 
