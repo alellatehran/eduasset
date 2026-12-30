@@ -3,7 +3,9 @@
 Release date: 2026-12-31
 
 ## Downloads
-- Package binaries were built and tested locally. Upload of the `.deb` files and checksum manifest to this repository is pending reconnection to the build computer.
+- [English Debian package](https://raw.githubusercontent.com/alellatehran/eduasset/main/release/v1.3.29/eduasset-en_1.3.29-1_all.deb)
+- [Persian Debian package](https://raw.githubusercontent.com/alellatehran/eduasset/main/release/v1.3.29/eduasset-fa_1.3.29-1_all.deb)
+- [SHA-256 checksums](https://raw.githubusercontent.com/alellatehran/eduasset/main/release/v1.3.29/SHA256SUMS)
 
 ## Updates
 - Improved English asset status and physical-condition filters.
@@ -20,6 +22,10 @@ Release date: 2026-12-31
 - Package contents exclude local databases and backup files. Each user gets a separate local data directory.
 
 ## Installation
-After the `.deb` assets are attached to this release, download the required package and install it with `sudo apt install ./PACKAGE_NAME.deb`.
+Download the required package and install it with:
+
+```bash
+sudo apt install ./PACKAGE_NAME.deb
+```
 
 The desktop application uses SQLite by default. PostgreSQL, LDAP/Active Directory and external integrations require separate deployment configuration and acceptance testing. Validate backup/restore, roles and workflows before production use.
