@@ -34,7 +34,7 @@ APT resolves package dependencies. An administrator password may be requested by
 
 ## Verify downloads
 
-The release includes a `SHA256SUMS` file containing SHA-256 checksums for both Debian packages and the Python source archive. After downloading all three files into the same directory structure shown in the checksum file, verify them with:
+The release includes a `SHA256SUMS` file. Verify the downloaded Debian package using its corresponding entry in the checksum file:
 
 ```bash
 sha256sum --check SHA256SUMS
