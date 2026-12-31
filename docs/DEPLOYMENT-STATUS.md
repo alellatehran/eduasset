@@ -1,50 +1,54 @@
 # Deployment Status and Known Limitations
 
-This document distinguishes implemented desktop workflows from infrastructure that still requires deployment work.
+This document distinguishes the capabilities included in the published desktop release from infrastructure that still requires deployment and validation.
 
-## Current published desktop build
+## Current published desktop release
 
-- Version: **1.3.29-1**
+- Version: **1.4.0-1**
 - Platform: Linux desktop
-- UI/runtime: Python 3 and GTK
+- Application: Python 3 with GTK-based user interface
 - Local database: SQLite
 - Languages: Persian and English
-- Package format: Debian `.deb`
+- Package format: Debian .deb
 
-## Prepared or implemented capabilities
+## Included desktop capabilities
 
-- Asset register and equipment records.
+- Equipment register and asset records.
 - Inventory counting and reconciliation.
-- Maintenance history, work orders and preventive-maintenance scheduling.
-- Procurement and approval workflows.
-- Transfer and custody request workflows.
-- Reporting, CSV export and local backup facilities.
-- Security-related API components including scoped tokens, rate limiting and request validation are present in the project.
+- Maintenance work orders, history and preventive-service scheduling.
+- Procurement requests and staged approval workflows.
+- Supplier evaluation records.
+- Equipment transfer and custody workflows.
+- Lifecycle-cost records and warranty indicators.
+- Equipment-shortage indicators based on equipment-name matching.
+- Batch QR label generation and PDF output.
+- Role-aware account access, personal password change and automatic inactivity locking.
+- Operational reports, exports and audit/activity records.
+
+Feature availability should be confirmed against the installed edition and its documentation.
 
 ## Important deployment limitations
 
-### PostgreSQL
+### Database architecture
 
-The PostgreSQL schema and setup/migration preparation are available in the project, but the running desktop application still uses SQLite. A live PostgreSQL deployment, data migration and integration acceptance tests have not been completed.
+The running desktop application uses a local SQLite database. PostgreSQL schema and migration preparation do not mean that PostgreSQL is connected to the running application. A live PostgreSQL deployment, migration and integration acceptance tests have not been completed.
 
 ### LDAP / Active Directory
 
-An LDAP adapter and configuration guidance are available. A real organizational directory connection has not been validated because deployment-specific server details, CA trust and service credentials must be supplied and tested by the organization.
+LDAP/Active Directory integration is not a commissioned, organization-tested production connection. A real deployment would require organization-specific directory details, secure credentials, certificate trust and end-to-end validation.
 
-### API and external integrations
+### API, TLS and external integrations
 
-Security controls have been added to the API components, but production deployment still requires a configured TLS certificate, deployment topology, secret rotation, monitoring and operational testing. ServiceNow and other third-party integrations should not be considered active unless separately configured and verified.
+The presence of API-related components does not constitute a production API service. A production deployment would require configured TLS, secret management and rotation, access-control review, monitoring, rate-limit validation and operational testing. ServiceNow and other third-party integrations are not active unless separately configured and verified.
+
+### Multi-site, mobile and hosted services
+
+The published release is a local desktop application. Hosted SaaS, multi-tenant or multi-site enterprise operation, mobile applications and offline synchronization are not validated capabilities of this release.
 
 ### Production readiness
 
-A clean installation on an independent computer and full user-acceptance testing remain outstanding. This repository therefore describes the software as an evaluation/release candidate, not as independently certified or production-approved software.
-
-## Working-tree follow-up — 2026-12-31
-
-The English UI received a focused consistency pass for asset-status and physical-condition filters, maintenance status handling, and operational status labels used by transfer/custody, reservation and inspection workflows. Jalali-formatted sample dates in the English edition's UI-state snapshot were normalized to ISO Gregorian dates. The SQLite integrity check passed and no Persian-script text was found in the inspected English database text fields. The installed UI was smoke-tested for the `Under Repair` asset filter, which returned the two matching records in the current sample dataset. JavaScript syntax checks passed for all six script blocks.
-
-**Packaging note:** these are updates to the working application files. A fresh Debian package containing this exact update has not yet been built or independently clean-installed; the published package above should not be assumed to contain these changes until a new package is produced and tested.
+The release has been built and tested in its development environment, but independent clean installation and full user-acceptance testing by a separate organization remain necessary. EduAsset is not represented as independently certified or production-approved.
 
 ## Recommended evaluation
 
-Use a test installation with representative equipment records and roles. Validate asset creation, inventory reconciliation, maintenance, procurement approvals, transfer approvals, exports, backup and restore before relying on the application for operational records.
+Use a controlled test installation with representative, non-sensitive records. Validate equipment registration, inventory reconciliation, maintenance, procurement approvals, transfers, exports, user roles, backup and restore before relying on the application for operational records.
