@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+APP_SRC="${EDUASSET_APP_SOURCE:-/opt/eduasset-en}"
+APP_HOME="${EDUASSET_USER_DIR:-$HOME/.local/share/eduasset-en}"
+if [ ! -d "$APP_SRC" ]; then echo "EduAsset package files are missing at $APP_SRC" >&2; exit 1; fi
+mkdir -p "$APP_HOME"
+if ! command -v rsync >/dev/null 2>&1; then echo "rsync is required. Install it with: sudo apt install rsync" >&2; exit 1; fi
+rsync -a --delete --exclude='/data/' --exclude='/backups/' --exclude='/reports/' --exclude='/__pycache__/' --exclude='*.pyc' "$APP_SRC/" "$APP_HOME/"
+mkdir -p "$APP_HOME/data" "$APP_HOME/backups" "$APP_HOME/reports"
+chmod 700 "$APP_HOME" "$APP_HOME/data" "$APP_HOME/backups" "$APP_HOME/reports"
+find "$APP_HOME/data" -type d -exec chmod 700 {} +
+find "$APP_HOME/data" -type f -exec chmod 600 {} +
+if [ ! -f "$APP_HOME/data/eduasset.sqlite" ] && [ -f "$APP_SRC/data/eduasset.sqlite" ]; then cp "$APP_SRC/data/eduasset.sqlite" "$APP_HOME/data/eduasset.sqlite"; chmod 600 "$APP_HOME/data/eduasset.sqlite"; fi
+if [ "${1:-}" = "--prepare-only" ]; then echo "EduAsset English user profile prepared at $APP_HOME"; exit 0; fi
+exec python3 "$APP_HOME/python-app/webview_app.py" "$@"
