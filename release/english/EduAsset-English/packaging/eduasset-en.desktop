@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=EduAsset (English)
+GenericName=Educational Asset Management
+Comment=Manage educational equipment and procurement
+Exec=/usr/bin/eduasset-en
+Icon=eduasset-en
+Terminal=false
+Categories=Office;
+StartupNotify=true

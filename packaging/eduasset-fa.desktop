@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=EduAsset (فارسی)
+GenericName=مدیریت تجهیزات آموزشی
+Comment=سامانه مدیریت دارایی و تدارکات مراکز آموزشی
+Exec=/usr/bin/eduasset-fa
+Icon=eduasset-fa
+Terminal=false
+Categories=Office;Education;
+StartupNotify=true
