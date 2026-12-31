@@ -2,56 +2,61 @@
 
 **Bilingual Linux desktop software for equipment and institutional asset management**
 
-EduAsset is designed for schools, vocational and technical colleges, universities, and other educational organizations that need a practical way to organize equipment records and day-to-day asset workflows.
+EduAsset is designed for schools, vocational and technical colleges, universities, training centers and other educational organizations that need a structured way to manage equipment records and day-to-day asset workflows.
 
-## What it helps organize
+## The operational challenge
 
-- **Equipment register:** equipment identifiers, descriptions, locations, assignments and lifecycle information.
-- **Inventory activities:** stock records, inventory-count sessions and reconciliation of recorded and counted items.
-- **Maintenance records:** work orders, service history and preventive-maintenance scheduling.
-- **Procurement workflow:** purchase requests, approval stages, quotations, purchase orders and goods receipt.
-- **Transfers and custody:** requests and approval steps for equipment movement and assignment.
-- **Operational visibility:** reports, CSV exports and activity/audit records.
+Educational organizations often manage equipment across classrooms, laboratories, workshops, offices and storage areas. When records and activities are fragmented, it becomes harder to track assignments, reconcile inventory, follow maintenance work and review purchasing requests.
 
-## Editions and platform
+EduAsset brings these related activities into one desktop application.
 
-- English and Persian user-interface editions.
-- Linux desktop application distributed as Debian packages.
-- Python 3, GTK user interface and local SQLite database.
+## Core capabilities
 
-**Current release:** 1.3.29  
-**Project and downloads:** https://github.com/alellatehran/eduasset
+- **Equipment register:** equipment records, identifiers, locations, assignments, warranty details and lifecycle information.
+- **Inventory management:** stock records, inventory-count sessions and reconciliation.
+- **Maintenance management:** work orders, service history and preventive-maintenance scheduling.
+- **Procurement workflows:** purchase requests, staged approvals, supplier evaluations and receiving activities.
+- **Transfers and custody:** workflows for equipment movement and assignment.
+- **Lifecycle information:** lifecycle-cost records, warranty indicators and equipment-shortage indicators.
+- **Operational records:** QR label generation, exports and activity/audit records.
+- **Access controls:** role-aware access and account-security functions in the desktop edition.
 
-## Deployment fit and important limitations
+## Language and platform
 
-The current release is a desktop application using a local SQLite database. It is best evaluated first by a single team or site in a controlled, non-production environment.
+- Separate English and Persian desktop editions.
+- Python 3 application with a GTK-based user interface.
+- Local SQLite relational database.
+- Debian package distribution for compatible Debian-based Linux systems.
 
-The current release is **not** presented as a fully hosted, multi-tenant or enterprise-wide platform. PostgreSQL is not yet connected to the running desktop application. Production LDAP/Active Directory, organization-specific TLS/API deployment, and live integrations with ServiceNow or other external platforms are not currently commissioned. Mobile/offline operation and certified enterprise deployment are not included in this release.
+**Current release:** [EduAsset 1.4.0](https://github.com/alellatehran/eduasset/releases/tag/v1.4.0-python)
 
-Organizations should review the installation and deployment documentation, test backup and restore procedures, and validate the application against their own workflows before operational use.
+## Deployment fit
 
-## Evaluation and commercial licensing
+The current product is a local Linux desktop application using SQLite. It can be evaluated by a department, school or team in a controlled, non-production environment.
 
-EduAsset is proprietary software. Evaluation access may be granted in writing for a defined internal assessment. Production use requires a separate written commercial license.
+It is not currently offered as a hosted SaaS platform or a validated multi-site enterprise deployment. PostgreSQL is not connected to the running desktop application. Production LDAP/Active Directory, production API/TLS hosting, ServiceNow or other live external integrations, mobile/offline operation and multi-tenant services are not validated features of this release.
 
-A commercial offer should define the licensed organization, edition, license metric, term, fees, upgrades and any support entitlement. No price, service-level commitment, customization, migration or support package is implied by the downloadable installer.
+Organizations should test installation, role permissions, approval workflows, exports, backup and restore in their own environment before operational rollout. Independent production certification is not claimed.
 
-The published EULA is a draft framework and must be completed and reviewed for the relevant jurisdiction before it is used as a binding agreement.
+## Evaluation approach
 
-## Suggested evaluation process
+1. Select one department, site or equipment category for a limited assessment.
+2. Prepare representative sample records without confidential personal or institutional data.
+3. Install the appropriate language edition on a compatible Debian-based Linux computer.
+4. Test the equipment, inventory, maintenance, procurement and transfer workflows relevant to the organization.
+5. Validate user roles, reporting, export, backup and restore.
+6. Document gaps and required integrations before considering operational deployment.
 
-1. Identify one department or equipment category for a limited evaluation.
-2. Prepare a small set of non-sensitive sample records.
-3. Install the appropriate language edition on a compatible Debian-based Linux system.
-4. Test equipment registration, inventory, maintenance, procurement and transfer workflows that matter to your organization.
-5. Record gaps and operational requirements before considering a commercial deployment.
+## Licensing and commercial enquiries
 
-Do not upload confidential student, staff, financial or institutional records to public issue trackers.
+EduAsset is proprietary software. Downloading the application does not grant a right to modify, redistribute or use it commercially.
 
-## Contact and next step
+Evaluation access may be provided under a separate written evaluation grant. Ongoing production use requires a separate written commercial license defining the licensed organization, license metric, term, fees, upgrades and any support entitlement.
 
-For product questions, evaluation enquiries or feature requests, open an issue on the project repository:
+The published EULA is a draft framework and must be reviewed and completed for the relevant jurisdiction before it is used as a binding agreement. No specific price, service-level commitment, customization or support package is implied by the downloadable installer.
 
-https://github.com/alellatehran/eduasset/issues
+## Contact
 
-Please describe your organization type, Linux distribution, approximate equipment-record volume and the workflows you want to evaluate. Do not include personal data, credentials or confidential records in a public issue.
+For evaluation enquiries, product questions, bug reports or feature requests, use the [EduAsset GitHub repository](https://github.com/alellatehran/eduasset) or [open an issue](https://github.com/alellatehran/eduasset/issues).
+
+Please do not include credentials, personal information or confidential institutional records in public issues.
